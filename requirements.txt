@@ -1,0 +1,7 @@
+flwr==1.30.0
+keras==3.14.1
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+tensorflow==2.21.0
+matplotlib==3.10.9
